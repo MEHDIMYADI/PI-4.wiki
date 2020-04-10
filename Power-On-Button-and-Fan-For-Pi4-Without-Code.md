@@ -1,4 +1,4 @@
-### Power On Button for turn on Pi4 and Fan For Pi4 no code required.
+### Power On Button for turn on Pi4 and Fan For Pi4 no code required (Python).
 
 ## Step 1: Parts Needed 
 For this project, we will use only a few components that are usually included in electronics kits for hobbyist that you can find on stores
